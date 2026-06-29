@@ -1,0 +1,903 @@
+
+> @workspace/flexblok-ds@0.0.0 dev /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds
+> vite --config vite.config.ts --host 0.0.0.0
+
+[replit-cartographer] Loaded @theme tokens from /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/index.css
+
+  [32m[1mVITE[22m v7.3.5[39m  [2mready in [0m[1m719[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.24.0.2:[1m5000[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:34:15 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/foundations.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:34:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/tokens.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:35:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/about.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:37:02 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m
+[2m11:37:06 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33m@radix-ui/react-select, @radix-ui/react-slider, @radix-ui/react-accordion, @radix-ui/react-radio-group, vaul[32m[39m
+[2m11:37:06 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:38:38 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/patterns.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:39:52 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/templates.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:40:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/blockchain-components.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:41:41 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/blockchain-components.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:09 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m
+[replit-cartographer] Error processing /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/components.tsx: SyntaxError: Identifier 'Select' has already been declared. (25:9)
+    at constructor (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:365:19)
+    at TypeScriptParserMixin.raise (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:6616:19)
+    at TypeScriptScopeHandler.declareName (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4878:21)
+    at TypeScriptParserMixin.declareNameFromIdentifier (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:7584:16)
+    at TypeScriptParserMixin.checkIdentifier (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:7580:12)
+    at TypeScriptParserMixin.checkLVal (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:7517:12)
+    at TypeScriptParserMixin.finishImportSpecifier (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14283:10)
+    at TypeScriptParserMixin.parseImportSpecifier (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14436:17)
+    at TypeScriptParserMixin.parseImportSpecifier (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10165:18)
+    at TypeScriptParserMixin.parseNamedImportSpecifiers (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14415:36)
+    at TypeScriptParserMixin.parseImportSpecifiersAndAfter (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14259:37)
+    at TypeScriptParserMixin.parseImport (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14252:17)
+    at TypeScriptParserMixin.parseImport (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9370:26)
+    at TypeScriptParserMixin.parseStatementContent (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12893:27)
+    at TypeScriptParserMixin.parseStatementContent (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9525:18)
+    at TypeScriptParserMixin.parseStatementLike (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12784:17)
+    at TypeScriptParserMixin.parseModuleItem (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12761:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:13333:36)
+    at TypeScriptParserMixin.parseBlockBody (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:13326:10)
+    at TypeScriptParserMixin.parseProgram (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12639:10)
+    at TypeScriptParserMixin.parseTopLevel (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12629:25)
+    at TypeScriptParserMixin.parse (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14505:25)
+    at TypeScriptParserMixin.parse (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10143:18)
+    at parse (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:14539:38)
+    at TransformPluginContext.handler (file:///home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@replit+vite-plugin-cartographer@0.5.21/node_modules/[4m@replit/vite-plugin-cartographer[24m/dist/index.mjs:210:23)
+    at async EnvironmentPluginContainer.transform (file:///home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/vite@7.3.5_@types+node@25.9.4_jiti@2.7.0_lightningcss@1.32.0_tsx@4.22.4_yaml@2.9.0/node_modules/[4mvite[24m/dist/node/chunks/config.js:28877:14)
+    at async loadAndTransform (file:///home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/vite@7.3.5_@types+node@25.9.4_jiti@2.7.0_lightningcss@1.32.0_tsx@4.22.4_yaml@2.9.0/node_modules/[4mvite[24m/dist/node/chunks/config.js:22746:26)
+    at async viteTransformMiddleware (file:///home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/vite@7.3.5_@types+node@25.9.4_jiti@2.7.0_lightningcss@1.32.0_tsx@4.22.4_yaml@2.9.0/node_modules/[4mvite[24m/dist/node/chunks/config.js:24622:20) {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'VarRedeclaration'[39m,
+  loc: Position { line: [33m25[39m, column: [33m9[39m, index: [33m1634[39m },
+  pos: [33m1634[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:09 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/components.tsx: Identifier 'Select' has already been declared. (25:9)
+
+[0m [90m 23 |[31m [36mimport[31m { [33mInfo[31m[33m,[31m [33mAlertCircle[31m[33m,[31m [33mCheckCircle2[31m[33m,[31m [33mSearch[31m } [36mfrom[31m [32m"lucide-react"[31m[33m;[31m
+ [90m 24 |[31m [36mimport[31m { cn } [36mfrom[31m [32m"@/lib/utils"[31m[33m;[31m
+[31m[1m>[22m[31m[90m 25 |[31m [36mimport[31m { [33mSelect[31m[33m,[31m [33mSelectContent[31m[33m,[31m [33mSelectItem[31m[33m,[31m [33mSelectTrigger[31m[33m,[31m [33mSelectValue[31m } [36mfrom[31m [32m"@/components/ui/select"[31m[33m;[31m
+ [90m    |[31m          [31m[1m^[22m[31m
+ [90m 26 |[31m
+ [90m 27 |[31m [36mconst[31m [33mCATEGORIES[31m [33m=[31m [
+ [90m 28 |[31m   {[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/components.tsx[39m:25:9
+[33m  23 |  import { Info, AlertCircle, CheckCircle2, Search } from "lucide-react";
+  24 |  import { cn } from "@/lib/utils";
+  25 |  import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+     |           ^
+  26 |  
+  27 |  const CATEGORIES = [[39m
+      at constructor (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:6616:19)
+      at TypeScriptScopeHandler.declareName (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4878:21)
+      at TypeScriptParserMixin.declareNameFromIdentifier (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:7584:16)
+      at TypeScriptParserMixin.checkIdentifier (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:7580:12)
+      at TypeScriptParserMixin.checkLVal (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:7517:12)
+      at TypeScriptParserMixin.finishImportSpecifier (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14283:10)
+      at TypeScriptParserMixin.parseImportSpecifier (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14436:17)
+      at TypeScriptParserMixin.parseImportSpecifier (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10165:18)
+      at TypeScriptParserMixin.parseNamedImportSpecifiers (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14415:36)
+      at TypeScriptParserMixin.parseImportSpecifiersAndAfter (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14259:37)
+      at TypeScriptParserMixin.parseImport (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14252:17)
+      at TypeScriptParserMixin.parseImport (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9370:26)
+      at TypeScriptParserMixin.parseStatementContent (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12893:27)
+      at TypeScriptParserMixin.parseStatementContent (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9525:18)
+      at TypeScriptParserMixin.parseStatementLike (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12784:17)
+      at TypeScriptParserMixin.parseModuleItem (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12761:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:13333:36)
+      at TypeScriptParserMixin.parseBlockBody (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:13326:10)
+      at TypeScriptParserMixin.parseProgram (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12639:10)
+      at TypeScriptParserMixin.parseTopLevel (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12629:25)
+      at TypeScriptParserMixin.parse (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14505:25)
+      at TypeScriptParserMixin.parse (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10143:18)
+      at parse (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:14539:38)
+      at parser (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+core@7.29.7/node_modules/@babel/core/lib/parser/index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+core@7.29.7/node_modules/@babel/core/lib/transformation/normalize-file.js:51:37)
+      at normalizeFile.next (<anonymous>)
+      at run (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+core@7.29.7/node_modules/@babel/core/lib/transformation/index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+core@7.29.7/node_modules/@babel/core/lib/transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:261:32)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:273:13
+      at async.call.result.err.err (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:223:11)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:189:28
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+core@7.29.7/node_modules/@babel/core/lib/gensync-utils/async.js:67:7
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:113:33
+      at step (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:287:14)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:273:13
+      at async.call.result.err.err (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/gensync@1.0.0-beta.2/node_modules/gensync/index.js:223:11)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:12 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/patterns.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:25 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/templates.tsx, /src/index.css[22m
+[replit-cartographer] Error processing /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/templates.tsx: SyntaxError: Expected corresponding JSX closing tag for <motion.button>. (310:16)
+    at constructor (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:365:19)
+    at TypeScriptParserMixin.raise (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:6616:19)
+    at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4739:16)
+    at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4761:17)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4771:19)
+    at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11098:23)
+    at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11083:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11063:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9854:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10916:61)
+    at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10921:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10898:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10848:21)
+    at /home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9792:39
+    at TypeScriptParserMixin.tryParse (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:6924:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9792:18)
+    at /home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:39
+    at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12443:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12510:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11692:28)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11348:23)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4776:20)
+    at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11098:23)
+    at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11083:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11063:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9854:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10916:61)
+    at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10921:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10898:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10848:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9803:20)
+    at TypeScriptParserMixin.parseFunctionBody (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12110:24)
+    at TypeScriptParserMixin.parseArrowExpression (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12092:10)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11704:12)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11348:23)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4776:20)
+    at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11098:23)
+    at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11083:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11063:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9854:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10916:61)
+    at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10921:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10898:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10848:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9803:20)
+    at /home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:39
+    at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12443:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12510:17) {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingClosingTagElement'[39m,
+  loc: Position { line: [33m310[39m, column: [33m16[39m, index: [33m17682[39m },
+  pos: [33m17682[39m,
+  syntaxPlugin: [32m'jsx'[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:25 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/templates.tsx: Expected corresponding JSX closing tag for <motion.button>. (310:16)
+
+[0m [90m 308 |[31m                     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 309 |[31m                   [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 310 |[31m                 [33m<[31m[33m/[31m[33mmotion[31m[33m.[31mdiv[33m>[31m
+ [90m     |[31m                 [31m[1m^[22m[31m
+ [90m 311 |[31m               ))}
+ [90m 312 |[31m             [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 313 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/templates.tsx[39m:310:16
+[33m  308 |                      </div>
+  309 |                    </div>
+  310 |                  </motion.div>
+      |                  ^
+  311 |                ))}
+  312 |              </div>[39m
+      at constructor (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:6616:19)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4739:16)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4761:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4771:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11098:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11083:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11063:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9854:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10916:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10921:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10898:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10848:21)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9792:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:6924:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9792:18)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12443:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12510:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11692:28)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11348:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4776:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11098:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11083:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11063:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9854:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10916:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10921:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10898:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10848:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9803:20)
+      at TypeScriptParserMixin.parseFunctionBody (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12110:24)
+      at TypeScriptParserMixin.parseArrowExpression (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12092:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11704:12)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11348:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4776:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11098:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11083:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11063:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9854:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10916:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10921:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10898:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10848:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9803:20)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12443:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12510:17)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:34 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/templates.tsx, /src/index.css[22m
+[replit-cartographer] Error processing /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/templates.tsx: SyntaxError: Expected corresponding JSX closing tag for <motion.button>. (311:16)
+    at constructor (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:365:19)
+    at TypeScriptParserMixin.raise (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:6616:19)
+    at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4739:16)
+    at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4761:17)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4771:19)
+    at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11098:23)
+    at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11083:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11063:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9854:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10916:61)
+    at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10921:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10898:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10848:21)
+    at /home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9792:39
+    at TypeScriptParserMixin.tryParse (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:6924:20)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9792:18)
+    at /home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:39
+    at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12443:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12510:17)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11692:28)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11348:23)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4776:20)
+    at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11098:23)
+    at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11083:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11063:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9854:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10916:61)
+    at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10921:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10898:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10848:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9803:20)
+    at TypeScriptParserMixin.parseFunctionBody (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12110:24)
+    at TypeScriptParserMixin.parseArrowExpression (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12092:10)
+    at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11704:12)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11348:23)
+    at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:4776:20)
+    at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11098:23)
+    at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11083:21)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:11063:23)
+    at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9854:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10916:61)
+    at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10921:23)
+    at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10898:23)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10848:21)
+    at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:9803:20)
+    at /home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:39
+    at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12443:12)
+    at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:10817:17)
+    at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/[4m.pnpm[24m/@babel+parser@7.29.7/node_modules/[4m@babel/parser[24m/lib/index.js:12510:17) {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingClosingTagElement'[39m,
+  loc: Position { line: [33m311[39m, column: [33m16[39m, index: [33m17741[39m },
+  pos: [33m17741[39m,
+  syntaxPlugin: [32m'jsx'[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:34 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/templates.tsx: Expected corresponding JSX closing tag for <motion.button>. (311:16)
+
+[0m [90m 309 |[31m                     [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 310 |[31m                   [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+[31m[1m>[22m[31m[90m 311 |[31m                 [33m<[31m[33m/[31m[33mmotion[31m[33m.[31mdiv[33m>[31m
+ [90m     |[31m                 [31m[1m^[22m[31m
+ [90m 312 |[31m               ))}
+ [90m 313 |[31m             [33m<[31m[33m/[31m[33mdiv[31m[33m>[31m
+ [90m 314 |[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/Attached-Assets/artifacts/flexblok-ds/src/pages/templates.tsx[39m:311:16
+[33m  309 |                      </div>
+  310 |                    </div>
+  311 |                  </motion.div>
+      |                  ^
+  312 |                ))}
+  313 |              </div>[39m
+      at constructor (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:6616:19)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4739:16)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4761:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4771:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11098:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11083:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11063:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9854:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10916:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10921:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10898:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10848:21)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9792:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:6924:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9792:18)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12443:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12510:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11692:28)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11348:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4776:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11098:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11083:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11063:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9854:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10916:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10921:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10898:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10848:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9803:20)
+      at TypeScriptParserMixin.parseFunctionBody (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12110:24)
+      at TypeScriptParserMixin.parseArrowExpression (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12092:10)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11704:12)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11348:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:4776:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11098:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11083:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:11063:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9854:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10916:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10921:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10898:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10848:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:9803:20)
+      at /home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12443:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:10817:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/Attached-Assets/node_modules/.pnpm/@babel+parser@7.29.7/node_modules/@babel/parser/lib/index.js:12510:17)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:35 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/templates.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:53 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/blockchain-components.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:44:54 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:45:03 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m [33m(x2)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:46:27 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:46:31 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/components.tsx, /src/index.css[22m [33m(x4)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m11:47:35 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/blockchain-components.tsx, /src/index.css[22m
